@@ -10,7 +10,7 @@
     <?php
 
     // Creating a class
-    class employee
+    class employee1
 
     {
         public $department;
@@ -19,7 +19,7 @@
             echo $this->college;
         }
     }
-   $a1=new employee();
+   $a1=new employee1();
    echo $a1->show();
    ?>
    </body>
